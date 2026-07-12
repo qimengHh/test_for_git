@@ -224,7 +224,7 @@ def main():
     config = {
         "WINDOW_SIZE": 128,      # 窗口大小 W128
         "HIDDEN_DIM": 64,       # 隐藏层维度 H128
-        "NUM_LSTM_LAYERS": 1,    # LSTM层数 L1
+        "NUM_LSTM_LAYERS": 2,    # LSTM层数 L1
         "DROPOUT_RATE": 0.0,     # 单层LSTM dropout必须为0
     }
 
